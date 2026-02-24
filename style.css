@@ -1,0 +1,43 @@
+#titulo{
+    font-size: 50px;
+    color: #1f06db;
+    text-align: center;
+    margin-top: 30px;
+}    
+
+.datos{
+    font-size: 20px;
+    color: #f90a0a;
+    text-align: left;
+    margin-top: 20px;
+    text-indent: 50px;
+}
+
+.caja{
+    width: 300px;
+    height: 200px;
+    margin-top: 20px;
+    border: 2px solid #e31a1a;
+background-color: rgb(81, 255, 0);
+
+}
+
+.container{
+    display: flex;
+    justify-content: space-between;
+}
+
+.card{
+    width: 100px;
+    height: 100px;
+    background-color: #c80b0b;
+    display: flex;
+    background-color: burlywood;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer{
+    background-color: azure;
+text-align: center;
+}
